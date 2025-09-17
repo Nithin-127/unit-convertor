@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container mt-5">
+        <h1 class="text-center mt-5">UNIT CONVERTER</h1> <br> <br>
+
+        <input id="result" class="form-control" placeholder="Enter the value" type="number" required> <br>
+        <select onchange="clicked(this.value)" id="options">
+            <option disabled selected>Choose Conversion</option>
+            <option class="options" value="cTof">Celsius → Fahrenheit</option>
+            <option class="options" value="fToc">Fahrenheit → Celsius</option>
+            <option class="options" value="kmTom">Kilometers → Meter</option>
+            <option class="options" value="mTokm">Meter → Kilometers</option>
+            <option class="options" value="kgTog">Kilograms → gram</option>
+            <option class="options" value="gTokg">grams → kilograms</option>
+        </select> <br>
+
+        <h2 id="output"></h2>
+
+    </div>
+
+    </div>
+
+</body>
+<script src="script.js"></script>
+</html>

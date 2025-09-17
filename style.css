@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background:rgb(131, 200, 219)
+}
+.container{
+    width: 700px;
+    height: 500px;
+    border:4px,solid,black;
+    box-shadow: rgba(184, 25, 25, 0.934) 0px 7px 29px 0px;
+}
+#options{
+    margin-left: 230px;
+    padding:10px;
+    background:rgb(210, 79, 56);
+    color: white;
+    
+    
+}
+.form-control{
+    width: 400px;
+    height: 50px;
+    margin-left: 130px;
+    box-shadow: rgba(216, 213, 133, 0.934) 0px 7px 29px 0px;
+    
+}
+
+#output{
+    color: chocolate;
+    font-size: 40px;
+    position: relative;
+    top: 50px;
+    left: 150px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
